@@ -1,5 +1,5 @@
 # User Stories
-1. User login system:
+## 1. User login system:
    a. Each user will be able to login to their own account securely and from any web browser on a computer or mobile device. They will be able to complete tasks and get information related to their specific account and circumstances.
 2. Class registration system:
    a. The user will be able to view classes and their information for which they may be interested in. In addition, users will be able to register, un-register, or add themselves to a wait list if they plan on taking a class.
